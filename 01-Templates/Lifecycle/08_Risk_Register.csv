@@ -1,0 +1,2 @@
+Risk ID,Category,Description,Trigger,Impact,Probability,Exposure,Risk Owner,Mitigation,Contingency,Status
+RK-01,Schedule,Key SME bandwidth,Vacation overlap,High,Med,High,PM,Backfill plan,Re-baseline if slip,Open

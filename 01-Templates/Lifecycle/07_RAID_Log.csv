@@ -1,0 +1,2 @@
+ID,Type,Title,Impact,Probability,Owner,Target Date,Status,Mitigation/Action
+R-001,Risk,SaaS integration delay,High,Medium,PM,2025-10-15,Open,Parallel build; escalate vendor SLA
